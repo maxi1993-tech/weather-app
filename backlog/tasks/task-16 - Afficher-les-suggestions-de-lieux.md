@@ -1,23 +1,31 @@
 ---
-id: TASK-15
-title: Activer le choix du jour
+id: TASK-16
+title: Afficher les suggestions de lieux
 status: To Do
 assignee: []
-created_date: '2026-12-27T00:14:18Z'
+created_date: '2026-12-27T00:26:04Z'
 updated_date: '2026-12-27T00:35:52Z'
 field_updated_at:
-  content: '2026-12-27T00:35:52.791Z'
+  content: '2026-12-27T00:35:52.419Z'
 labels: []
 dependencies: []
-ordinal: 15000
+ordinal: 16000
 workflow_history:
-  - at: '2026-12-27T00:14:18Z'
+  - at: '2026-12-27T00:26:04Z'
     status: To Do
 ---
 
+## Description
+
+<!-- SECTION:DESCRIPTION:BEGIN -->
+Une liste de lieux s'ouvre sous le champ de recherche. Maquette : design/dropdown-state.jpg.
+<!-- SECTION:DESCRIPTION:END -->
+
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 Choisir un jour affiche ses prévisions par heure
+- [ ] #1 Les lieux trouvés s'affichent sous le champ
+- [ ] #2 Choisir un lieu affiche sa météo
+- [ ] #3 La liste se parcourt au clavier et se ferme avec Échap
 <!-- AC:END -->
 
 ## Definition of Done

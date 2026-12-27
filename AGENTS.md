@@ -18,8 +18,12 @@
 
 - `pnpm install` : installer les paquets
 - `pnpm dev` : lancer le site
-- `pnpm lint` : contrôler le JavaScript
+- `pnpm lint` : contrôler le JavaScript et l'accessibilité du JSX
+- `pnpm lint:css` : contrôler le CSS
+- `pnpm format` : remettre le code en forme
+- `pnpm test` : lancer les tests
 - `pnpm build` : préparer la version à publier
+- `pnpm check` : lancer tous les contrôles et le build, avant chaque commit
 
 ## Contraintes et pièges
 

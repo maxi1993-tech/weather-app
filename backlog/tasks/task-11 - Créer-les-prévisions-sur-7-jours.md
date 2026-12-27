@@ -1,15 +1,15 @@
 ---
-id: TASK-10
-title: Créer les prévisions par heure
+id: TASK-11
+title: Créer les prévisions sur 7 jours
 status: To Do
 assignee: []
 created_date: '2026-12-26T23:58:26Z'
-updated_date: '2026-12-27T00:39:21Z'
+updated_date: '2026-12-27T00:44:56Z'
 field_updated_at:
-  content: '2026-12-27T00:39:21.270Z'
+  content: '2026-12-27T00:44:56.020Z'
 labels: []
 dependencies: []
-ordinal: 10000
+ordinal: 11000
 workflow_history:
   - at: '2026-12-26T23:58:26Z'
     status: To Do
@@ -17,7 +17,8 @@ workflow_history:
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 Sur ordinateur, le bloc est à droite de la page et sa liste défile
+- [ ] #1 Les sept jours affichent leur nom, leur icône et les températures maximale et minimale
+- [ ] #2 Ils sont sur trois colonnes sur mobile et sept sur ordinateur
 <!-- AC:END -->
 
 ## Definition of Done
@@ -33,5 +34,5 @@ workflow_history:
 ## Implementation Notes
 
 <!-- SECTION:NOTES:BEGIN -->
-Idée de Max, 27/12/2026, à confirmer en codant : une section avec un h2, un select natif pour le jour et une liste ordonnée ol pour les heures.
+Idée de Max, 27/12/2026, à confirmer en codant : une liste ordonnée ol, avec un li par jour.
 <!-- SECTION:NOTES:END -->

@@ -1,31 +1,23 @@
 ---
-id: TASK-12
-title: Gérer le chargement et l'erreur de l'API
+id: TASK-17
+title: Activer le choix du jour
 status: To Do
 assignee: []
-created_date: '2026-12-27T00:26:04Z'
-updated_date: '2026-12-27T00:35:51Z'
+created_date: '2026-12-27T00:14:18Z'
+updated_date: '2026-12-27T00:35:52Z'
 field_updated_at:
-  content: '2026-12-27T00:35:51.614Z'
+  content: '2026-12-27T00:35:52.791Z'
 labels: []
 dependencies: []
-ordinal: 12000
+ordinal: 17000
 workflow_history:
-  - at: '2026-12-27T00:26:04Z'
+  - at: '2026-12-27T00:14:18Z'
     status: To Do
 ---
 
-## Description
-
-<!-- SECTION:DESCRIPTION:BEGIN -->
-Maquettes : design/loading-state.jpg et design/api-error-state.jpg.
-<!-- SECTION:DESCRIPTION:END -->
-
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 Pendant le chargement, les blocs vides de la maquette s'affichent
-- [ ] #2 Si l'API échoue, l'écran d'erreur remplace la page
-- [ ] #3 Le bouton Retry relance la demande
+- [ ] #1 Choisir un jour affiche ses prévisions par heure
 <!-- AC:END -->
 
 ## Definition of Done

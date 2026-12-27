@@ -1,5 +1,5 @@
 ---
-id: TASK-17
+id: TASK-20
 title: Faire le contrôle final
 status: To Do
 assignee: []
@@ -9,7 +9,7 @@ field_updated_at:
   content: '2026-12-27T00:35:53.900Z'
 labels: []
 dependencies: []
-ordinal: 17000
+ordinal: 20000
 workflow_history:
   - at: '2026-12-27T00:18:45Z'
     status: To Do

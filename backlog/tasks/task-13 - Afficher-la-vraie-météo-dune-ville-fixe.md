@@ -1,34 +1,30 @@
 ---
-id: TASK-16
-title: Activer le changement d'unités
+id: TASK-13
+title: Afficher la vraie météo d'une ville fixe
 status: To Do
 assignee: []
-created_date: '2026-12-27T00:14:18Z'
-updated_date: '2026-12-27T00:54:25Z'
+created_date: '2026-12-27T00:14:17Z'
+updated_date: '2026-12-27T00:35:51Z'
 field_updated_at:
-  content: '2026-12-27T00:54:25.720Z'
+  content: '2026-12-27T00:35:51.223Z'
 labels: []
 dependencies: []
-ordinal: 16000
+ordinal: 13000
 workflow_history:
-  - at: '2026-12-27T00:14:19Z'
+  - at: '2026-12-27T00:14:17Z'
     status: To Do
 ---
 
 ## Description
 
 <!-- SECTION:DESCRIPTION:BEGIN -->
-Maquettes : design/dropdown-state.jpg et les versions imperial.
+Les coordonnées sont écrites dans le code. Les données viennent d'Open-Meteo et remplacent les valeurs écrites en dur.
 <!-- SECTION:DESCRIPTION:END -->
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 Le menu bascule entre métrique et impérial
-- [ ] #2 Température, vent et précipitations se changent aussi séparément
-- [ ] #3 Le menu s'ouvre et se ferme, à la souris et au clavier
-- [ ] #4 Les choix actifs sont cochés
-- [ ] #5 Le premier bouton passe de Switch to Imperial à Switch to Metric
-- [ ] #6 Un test vérifie les conversions, par exemple 20 °C donne 68 °F
+- [ ] #1 La météo actuelle, les indicateurs, les 7 jours et les heures viennent de l'API
+- [ ] #2 Chaque code météo de l'API affiche la bonne icône
 <!-- AC:END -->
 
 ## Definition of Done

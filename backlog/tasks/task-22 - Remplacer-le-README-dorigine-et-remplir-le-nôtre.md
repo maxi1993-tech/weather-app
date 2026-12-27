@@ -1,5 +1,5 @@
 ---
-id: TASK-19
+id: TASK-22
 title: Remplacer le README d'origine et remplir le nôtre
 status: To Do
 assignee: []
@@ -9,7 +9,7 @@ field_updated_at:
   content: '2026-12-27T00:35:55.489Z'
 labels: []
 dependencies: []
-ordinal: 19000
+ordinal: 22000
 workflow_history:
   - at: '2026-12-27T00:05:09Z'
     status: To Do

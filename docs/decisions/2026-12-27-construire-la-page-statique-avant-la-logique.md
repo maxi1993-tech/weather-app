@@ -1,7 +1,7 @@
 ---
 title: "Construire la page statique avant la logique"
 date: "2026-12-27"
-status: draft
+status: active
 type: decision
 tags: [react,architecture]
 ---
@@ -28,8 +28,8 @@ Par couches : la page statique d'abord, composant par composant, puis la logique
 
 ## Conséquences
 
-- Les tâches 4 à 10 sont statiques, les tâches 11 à 16 ajoutent la logique.
-- Les données écrites en dur sont remplacées à la tâche 11.
+- Les tâches 6 à 12 sont statiques, les tâches 13 à 18 ajoutent la logique.
+- Les données écrites en dur sont remplacées à la tâche 13.
 
 ## Références
 

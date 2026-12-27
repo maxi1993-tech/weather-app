@@ -1,12 +1,12 @@
 ---
 id: TASK-9
-title: Créer les prévisions sur 7 jours
+title: Créer la carte de météo actuelle
 status: To Do
 assignee: []
 created_date: '2026-12-26T23:58:26Z'
-updated_date: '2026-12-27T00:44:56Z'
+updated_date: '2026-12-27T00:44:55Z'
 field_updated_at:
-  content: '2026-12-27T00:44:56.020Z'
+  content: '2026-12-27T00:44:55.276Z'
 labels: []
 dependencies: []
 ordinal: 9000
@@ -17,8 +17,8 @@ workflow_history:
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 Les sept jours affichent leur nom, leur icône et les températures maximale et minimale
-- [ ] #2 Ils sont sur trois colonnes sur mobile et sept sur ordinateur
+- [ ] #1 Le lieu, la date, l'icône et la température sont affichés
+- [ ] #2 Le fond change entre mobile et ordinateur : bg-today-small.svg et bg-today-large.svg
 <!-- AC:END -->
 
 ## Definition of Done
@@ -34,5 +34,5 @@ workflow_history:
 ## Implementation Notes
 
 <!-- SECTION:NOTES:BEGIN -->
-Idée de Max, 27/12/2026, à confirmer en codant : une liste ordonnée ol, avec un li par jour.
+Idée de Max, 27/12/2026, à confirmer en codant : un article, avec la date dans une balise time.
 <!-- SECTION:NOTES:END -->

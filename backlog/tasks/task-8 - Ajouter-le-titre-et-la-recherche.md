@@ -1,31 +1,25 @@
 ---
-id: TASK-14
-title: Afficher les suggestions de lieux
+id: TASK-8
+title: Ajouter le titre et la recherche
 status: To Do
 assignee: []
-created_date: '2026-12-27T00:26:04Z'
-updated_date: '2026-12-27T00:35:52Z'
+created_date: '2026-12-26T23:58:26Z'
+updated_date: '2026-12-27T00:44:54Z'
 field_updated_at:
-  content: '2026-12-27T00:35:52.419Z'
+  content: '2026-12-27T00:44:54.871Z'
 labels: []
 dependencies: []
-ordinal: 14000
+ordinal: 8000
 workflow_history:
-  - at: '2026-12-27T00:26:04Z'
+  - at: '2026-12-26T23:58:26Z'
     status: To Do
 ---
 
-## Description
-
-<!-- SECTION:DESCRIPTION:BEGIN -->
-Une liste de lieux s'ouvre sous le champ de recherche. Maquette : design/dropdown-state.jpg.
-<!-- SECTION:DESCRIPTION:END -->
-
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 Les lieux trouvés s'affichent sous le champ
-- [ ] #2 Choisir un lieu affiche sa météo
-- [ ] #3 La liste se parcourt au clavier et se ferme avec Échap
+- [ ] #1 Le titre, le champ et le bouton Search sont affichés
+- [ ] #2 Le champ a un label, même s'il est masqué visuellement
+- [ ] #3 Sur mobile, le bouton passe sous le champ
 <!-- AC:END -->
 
 ## Definition of Done
@@ -37,3 +31,9 @@ Une liste de lieux s'ouvre sous le champ de recherche. Maquette : design/dropdow
 - [ ] #5 Aucune erreur dans la console
 - [ ] #6 Décisions, bugs et leçons notés dans docs/, ou rien à noter
 <!-- DOD:END -->
+
+## Implementation Notes
+
+<!-- SECTION:NOTES:BEGIN -->
+Idée de Max, 27/12/2026, à confirmer en codant : un h1, puis un form avec un label, un input de type search et un bouton.
+<!-- SECTION:NOTES:END -->

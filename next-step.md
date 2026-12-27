@@ -6,15 +6,15 @@ written-by: close-session
 
 # Reprise
 
-Projet créé : Vite, suivi, 19 tâches et premières décisions. `pnpm lint` et `pnpm build` passent. Le code est encore celui de la démo de Vite.
+La démo de Vite est supprimée. Les outils de qualité sont en place et `pnpm check` les lance tous. La TASK-3 commence par le choix des cas à tester pour °C en °F : normal, zéro, négatif et arrondi. Le tableau a 22 tâches, renumérotées le 27/12/2026.
 
 Blocage : aucun.
 Git : voir `git status -sb`.
 
 ## Prochaines actions
 
-1. TASK-1 Supprimer la démo de Vite
-2. TASK-2 Installer les outils de qualité
-3. TASK-3 Préparer les styles de base
-4. TASK-4 Créer le Layout avec le Header et le Footer
-5. TASK-5 Ajouter le menu des unités dans le Header
+1. TASK-3 Apprendre les tests avec les conversions d'unités
+2. TASK-4 Contrôler chaque push avec GitHub (CI)
+3. TASK-5 Préparer les styles de base
+4. TASK-6 Créer le Layout avec le Header et le Footer
+5. TASK-7 Ajouter le menu des unités dans le Header

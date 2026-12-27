@@ -1,5 +1,5 @@
 ---
-id: TASK-3
+id: TASK-5
 title: Préparer les styles de base
 status: To Do
 assignee: []
@@ -9,7 +9,7 @@ field_updated_at:
   content: '2026-12-27T00:35:48.043Z'
 labels: []
 dependencies: []
-ordinal: 3000
+ordinal: 5000
 workflow_history:
   - at: '2026-12-27T00:26:04Z'
     status: To Do

@@ -1,7 +1,7 @@
 ---
 title: "Choisir ESLint plutôt qu'Oxlint"
 date: "2026-12-27"
-status: draft
+status: active
 type: decision
 tags: [javascript,react]
 ---

@@ -1,25 +1,31 @@
 ---
-id: TASK-6
-title: Ajouter le titre et la recherche
+id: TASK-15
+title: Activer la recherche
 status: To Do
 assignee: []
-created_date: '2026-12-26T23:58:26Z'
-updated_date: '2026-12-27T00:44:54Z'
+created_date: '2026-12-27T00:14:18Z'
+updated_date: '2026-12-27T00:35:52Z'
 field_updated_at:
-  content: '2026-12-27T00:44:54.871Z'
+  content: '2026-12-27T00:35:52.024Z'
 labels: []
 dependencies: []
-ordinal: 6000
+ordinal: 15000
 workflow_history:
-  - at: '2026-12-26T23:58:26Z'
+  - at: '2026-12-27T00:14:18Z'
     status: To Do
 ---
 
+## Description
+
+<!-- SECTION:DESCRIPTION:BEGIN -->
+Transformer le nom du lieu en coordonnées, puis demander sa météo. Maquettes : design/search-in-progress-state.jpg et design/no-results-state.jpg.
+<!-- SECTION:DESCRIPTION:END -->
+
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 Le titre, le champ et le bouton Search sont affichés
-- [ ] #2 Le champ a un label, même s'il est masqué visuellement
-- [ ] #3 Sur mobile, le bouton passe sous le champ
+- [ ] #1 Chercher un lieu affiche sa météo
+- [ ] #2 La recherche en cours est affichée
+- [ ] #3 Sans résultat, la météo disparaît et le message s'affiche
 <!-- AC:END -->
 
 ## Definition of Done
@@ -31,9 +37,3 @@ workflow_history:
 - [ ] #5 Aucune erreur dans la console
 - [ ] #6 Décisions, bugs et leçons notés dans docs/, ou rien à noter
 <!-- DOD:END -->
-
-## Implementation Notes
-
-<!-- SECTION:NOTES:BEGIN -->
-Idée de Max, 27/12/2026, à confirmer en codant : un h1, puis un form avec un label, un input de type search et un bouton.
-<!-- SECTION:NOTES:END -->

@@ -19,6 +19,8 @@ L'utilisateur peut :
 9. utiliser la page sur toutes les tailles d'écran, à partir de 320 px ;
 10. voir les états de survol et de focus des éléments interactifs.
 
+À l'ouverture, avant toute recherche, la page affiche la météo de Berlin, la ville de la maquette, en unités métriques : °C, km/h et mm.
+
 La maquette prévoit aussi le chargement, l'erreur de l'API, la recherche en cours, les suggestions de lieux et l'absence de résultat.
 
 Hors périmètre : les neuf idées de `../backlog/drafts/`, tant que Max n'en fait pas des tâches.

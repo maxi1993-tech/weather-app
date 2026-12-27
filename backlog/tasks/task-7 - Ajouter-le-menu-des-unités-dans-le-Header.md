@@ -1,31 +1,24 @@
 ---
-id: TASK-13
-title: Activer la recherche
+id: TASK-7
+title: Ajouter le menu des unités dans le Header
 status: To Do
 assignee: []
-created_date: '2026-12-27T00:14:18Z'
-updated_date: '2026-12-27T00:35:52Z'
+created_date: '2026-12-26T23:58:26Z'
+updated_date: '2026-12-27T00:44:54Z'
 field_updated_at:
-  content: '2026-12-27T00:35:52.024Z'
+  content: '2026-12-27T00:44:54.421Z'
 labels: []
 dependencies: []
-ordinal: 13000
+ordinal: 7000
 workflow_history:
-  - at: '2026-12-27T00:14:18Z'
+  - at: '2026-12-26T23:58:26Z'
     status: To Do
 ---
 
-## Description
-
-<!-- SECTION:DESCRIPTION:BEGIN -->
-Transformer le nom du lieu en coordonnées, puis demander sa météo. Maquettes : design/search-in-progress-state.jpg et design/no-results-state.jpg.
-<!-- SECTION:DESCRIPTION:END -->
-
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 Chercher un lieu affiche sa météo
-- [ ] #2 La recherche en cours est affichée
-- [ ] #3 Sans résultat, la météo disparaît et le message s'affiche
+- [ ] #1 Le bouton Units et le menu ouvert de la maquette sont affichés, sans logique
+- [ ] #2 Les trois groupes sont présents : température, vent et précipitations
 <!-- AC:END -->
 
 ## Definition of Done
@@ -37,3 +30,9 @@ Transformer le nom du lieu en coordonnées, puis demander sa météo. Maquettes 
 - [ ] #5 Aucune erreur dans la console
 - [ ] #6 Décisions, bugs et leçons notés dans docs/, ou rien à noter
 <!-- DOD:END -->
+
+## Implementation Notes
+
+<!-- SECTION:NOTES:BEGIN -->
+Idée de Max, 27/12/2026, à confirmer en codant : le menu des unités est un composant placé dans le Header.
+<!-- SECTION:NOTES:END -->

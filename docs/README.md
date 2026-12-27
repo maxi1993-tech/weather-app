@@ -4,7 +4,9 @@
 | --- | --- |
 | Ce que le projet doit faire | `spec.md` |
 | Comment il est construit | `architecture.md` |
-| Maquettes, couleurs, schémas | `design/` |
+| Les maquettes | `../design/` |
+| Les couleurs et les polices | `../style-guide.md` |
+| Les schémas | `design/` |
 | Comment refaire quelque chose | `guides/` |
 | Pourquoi ce choix | `decisions/` |
 | Un problème déjà vu | `bugs/` |
