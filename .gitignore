@@ -28,6 +28,30 @@ dist-ssr
 .env.*
 !.env.example
 
+# Keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+id_rsa*
+id_ed25519*
+
+# Private or local files
+/docs/brief/
+/.claude/settings.local.json
+
+# Design files
+*.fig
+*.sketch
+*.xd
+
+# Test reports
+coverage/
+playwright-report/
+test-results/
+
 # Windows
 Thumbs.db
 Desktop.ini
