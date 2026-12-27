@@ -1,12 +1,13 @@
 ---
 id: TASK-1
 title: Supprimer la démo de Vite
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-12-27T00:05:41Z'
-updated_date: '2026-12-27T00:35:47Z'
+updated_date: '2026-12-27T12:21:06Z'
 field_updated_at:
-  content: '2026-12-27T00:35:47.200Z'
+  content: '2026-12-27T12:21:06.837Z'
+  status: '2026-12-27T12:21:06.836Z'
 labels: []
 dependencies: []
 type: chore
@@ -14,6 +15,10 @@ ordinal: 1000
 workflow_history:
   - at: '2026-12-27T00:05:42Z'
     status: To Do
+  - at: '2026-12-27T12:21:06Z'
+    from: To Do
+    status: Done
+    checked: {ac: [1, 2, 3], dod: [1]}
 ---
 
 ## Description
@@ -26,12 +31,12 @@ Le modèle de Vite ajoute une page de démonstration, avec ses images et ses sty
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 La démo et ses fichiers inutilisés sont retirés
-- [ ] #2 Le favicon et le titre de la page sont ceux du projet
-- [ ] #3 La page se lance sans erreur dans la console
+- [x] #1 La démo et ses fichiers inutilisés sont retirés
+- [x] #2 Le favicon et le titre de la page sont ceux du projet
+- [x] #3 La page se lance sans erreur dans la console
 <!-- AC:END -->
 
 ## Definition of Done
 <!-- DOD:BEGIN -->
-- [ ] #1 Décisions, bugs et leçons notés dans docs/, ou rien à noter
+- [x] #1 Décisions, bugs et leçons notés dans docs/, ou rien à noter
 <!-- DOD:END -->
