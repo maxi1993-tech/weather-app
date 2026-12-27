@@ -1,5 +1,5 @@
 import { describe, expect, test } from "vitest";
-import { celsiusToFahrenheit, kmhToMph } from "./convertUnits.js";
+import { celsiusToFahrenheit, kmhToMph, mmToInches } from "./convertUnits.js";
 
 describe("celsiusToFahrenheit", () => {
   test("convertit une température positive", () => {
@@ -34,5 +34,19 @@ describe("kmhToMph", () => {
 
   test("arrondit vers le haut quand l'entier supérieur est le plus proche", () => {
     expect(kmhToMph(30)).toBe(19);
+  });
+});
+
+describe("mmToInches", () => {
+  test("convertit une pluie nulle", () => {
+    expect(mmToInches(0)).toBe(0);
+  });
+
+  test("arrondit vers le haut à deux décimales", () => {
+    expect(mmToInches(1)).toBe(0.04);
+  });
+
+  test("arrondit vers le bas à deux décimales", () => {
+    expect(mmToInches(10)).toBe(0.39);
   });
 });
