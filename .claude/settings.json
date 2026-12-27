@@ -1,0 +1,26 @@
+{
+  "model": "opus",
+  "effortLevel": "medium",
+  "permissions": {
+    "deny": [
+      "Read(//**/.env)",
+      "Read(//**/.env.*)",
+      "Read(//**/*.pem)",
+      "Read(//**/*.key)",
+      "Read(//**/*.p12)",
+      "Read(//**/*.pfx)"
+    ],
+    "ask": [
+      "Edit(/src/**)",
+      "Edit(/app/**)",
+      "Edit(/server/**)",
+      "Edit(/public/**)",
+      "Edit(/tests/**)",
+      "Edit(/*.html)",
+      "Edit(/*.css)",
+      "Edit(/*.js)",
+      "Edit(/*.ts)",
+      "Edit(/package.json)"
+    ]
+  }
+}

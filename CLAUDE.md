@@ -1,3 +1,3 @@
-This project uses AGENTS.md as the source of truth for AI assistant behavior.
+@AGENTS.md
 
-See ./AGENTS.md for full instructions on how to assist with this challenge.
+Si le contenu d'`AGENTS.md` n'est pas chargé, lis ce fichier avant de travailler.
