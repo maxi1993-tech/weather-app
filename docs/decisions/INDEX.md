@@ -1,4 +1,4 @@
-<!-- notes.js dc856d4db16c9366a739814c86b9af9d31360a56ae75c422e4e3ede4297c3e97 -->
+<!-- notes.js 29d389996bd22a9883cf9d5cb710367bce68f5c6bf1c17d24259a2df8a4b569e -->
 # decisions
 
 - 2026-12-27 [Utiliser un select natif pour le choix du jour](2026-12-27-utiliser-un-select-natif-pour-le-choix-du-jour.md) · active · html, accessibilite
@@ -7,6 +7,7 @@
 - 2026-12-27 [Garder un commit de fusion par branche](2026-12-27-garder-un-commit-de-fusion-par-branche.md) · active · git, documentation
 - 2026-12-27 [Garder deux décimales pour la pluie en pouces](2026-12-27-garder-deux-decimales-pour-la-pluie-en-pouces.md) · active · javascript, donnees
 - 2026-12-27 [Écrire le style en CSS natif](2026-12-27-ecrire-le-style-en-css-natif.md) · active · css, autonomie
+- 2026-12-27 [Contrôler chaque push avec GitHub Actions](2026-12-27-controler-chaque-push-avec-github-actions.md) · active · git, tests
 - 2026-12-27 [Construire la page statique avant la logique](2026-12-27-construire-la-page-statique-avant-la-logique.md) · active · react, architecture
 - 2026-12-27 [Choisir ESLint plutôt qu'Oxlint](2026-12-27-choisir-eslint-plutot-qu-oxlint.md) · active · javascript, react
 - 2026-12-27 [Choisir eslint-plugin-jsx-a11y-x pour l'accessibilité](2026-12-27-choisir-eslint-plugin-jsx-a11y-x-pour-l-accessibilite.md) · active · accessibilite, react
