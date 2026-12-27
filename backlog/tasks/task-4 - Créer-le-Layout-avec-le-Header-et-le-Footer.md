@@ -4,9 +4,9 @@ title: Créer le Layout avec le Header et le Footer
 status: To Do
 assignee: []
 created_date: '2026-12-26T23:58:26Z'
-updated_date: '2026-12-27T00:44:54Z'
+updated_date: '2026-12-27T00:54:25Z'
 field_updated_at:
-  content: '2026-12-27T00:44:54.025Z'
+  content: '2026-12-27T00:54:25.262Z'
 labels: []
 dependencies: []
 ordinal: 4000
@@ -19,6 +19,7 @@ workflow_history:
 <!-- AC:BEGIN -->
 - [ ] #1 Le Header affiche le logo, et le Footer l'attribution du challenge
 - [ ] #2 La page a un seul main, placé entre le Header et le Footer
+- [ ] #3 Le travail est fait sur une branche feature/layout, testé, puis fusionné dans main
 <!-- AC:END -->
 
 ## Definition of Done
@@ -35,4 +36,6 @@ workflow_history:
 
 <!-- SECTION:NOTES:BEGIN -->
 Idée de Max, 27/12/2026, à confirmer en codant : un composant Layout avec le Header et le Footer, et le main entre les deux.
+
+À partir de cette tâche : une branche par fonctionnalité.
 <!-- SECTION:NOTES:END -->

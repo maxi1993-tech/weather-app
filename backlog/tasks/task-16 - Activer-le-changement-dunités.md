@@ -4,9 +4,9 @@ title: Activer le changement d'unités
 status: To Do
 assignee: []
 created_date: '2026-12-27T00:14:18Z'
-updated_date: '2026-12-27T00:35:53Z'
+updated_date: '2026-12-27T00:54:25Z'
 field_updated_at:
-  content: '2026-12-27T00:35:53.163Z'
+  content: '2026-12-27T00:54:25.720Z'
 labels: []
 dependencies: []
 ordinal: 16000
@@ -28,6 +28,7 @@ Maquettes : design/dropdown-state.jpg et les versions imperial.
 - [ ] #3 Le menu s'ouvre et se ferme, à la souris et au clavier
 - [ ] #4 Les choix actifs sont cochés
 - [ ] #5 Le premier bouton passe de Switch to Imperial à Switch to Metric
+- [ ] #6 Un test vérifie les conversions, par exemple 20 °C donne 68 °F
 <!-- AC:END -->
 
 ## Definition of Done
