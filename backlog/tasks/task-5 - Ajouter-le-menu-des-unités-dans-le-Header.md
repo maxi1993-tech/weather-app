@@ -4,9 +4,9 @@ title: Ajouter le menu des unités dans le Header
 status: To Do
 assignee: []
 created_date: '2026-12-26T23:58:26Z'
-updated_date: '2026-12-27T00:39:19Z'
+updated_date: '2026-12-27T00:44:54Z'
 field_updated_at:
-  content: '2026-12-27T00:39:19.351Z'
+  content: '2026-12-27T00:44:54.421Z'
 labels: []
 dependencies: []
 ordinal: 5000
@@ -14,6 +14,12 @@ workflow_history:
   - at: '2026-12-26T23:58:26Z'
     status: To Do
 ---
+
+## Acceptance Criteria
+<!-- AC:BEGIN -->
+- [ ] #1 Le bouton Units et le menu ouvert de la maquette sont affichés, sans logique
+- [ ] #2 Les trois groupes sont présents : température, vent et précipitations
+<!-- AC:END -->
 
 ## Definition of Done
 <!-- DOD:BEGIN -->

@@ -4,9 +4,9 @@ title: Créer le Layout avec le Header et le Footer
 status: To Do
 assignee: []
 created_date: '2026-12-26T23:58:26Z'
-updated_date: '2026-12-27T00:39:18Z'
+updated_date: '2026-12-27T00:44:54Z'
 field_updated_at:
-  content: '2026-12-27T00:39:18.921Z'
+  content: '2026-12-27T00:44:54.025Z'
 labels: []
 dependencies: []
 ordinal: 4000
@@ -14,6 +14,12 @@ workflow_history:
   - at: '2026-12-26T23:58:26Z'
     status: To Do
 ---
+
+## Acceptance Criteria
+<!-- AC:BEGIN -->
+- [ ] #1 Le Header affiche le logo, et le Footer l'attribution du challenge
+- [ ] #2 La page a un seul main, placé entre le Header et le Footer
+<!-- AC:END -->
 
 ## Definition of Done
 <!-- DOD:BEGIN -->

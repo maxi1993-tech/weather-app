@@ -4,9 +4,9 @@ title: Créer la carte de météo actuelle
 status: To Do
 assignee: []
 created_date: '2026-12-26T23:58:26Z'
-updated_date: '2026-12-27T00:39:20Z'
+updated_date: '2026-12-27T00:44:55Z'
 field_updated_at:
-  content: '2026-12-27T00:39:20.121Z'
+  content: '2026-12-27T00:44:55.276Z'
 labels: []
 dependencies: []
 ordinal: 7000
@@ -14,6 +14,12 @@ workflow_history:
   - at: '2026-12-26T23:58:26Z'
     status: To Do
 ---
+
+## Acceptance Criteria
+<!-- AC:BEGIN -->
+- [ ] #1 Le lieu, la date, l'icône et la température sont affichés
+- [ ] #2 Le fond change entre mobile et ordinateur : bg-today-small.svg et bg-today-large.svg
+<!-- AC:END -->
 
 ## Definition of Done
 <!-- DOD:BEGIN -->

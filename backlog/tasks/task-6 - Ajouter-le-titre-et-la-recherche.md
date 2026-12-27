@@ -4,9 +4,9 @@ title: Ajouter le titre et la recherche
 status: To Do
 assignee: []
 created_date: '2026-12-26T23:58:26Z'
-updated_date: '2026-12-27T00:39:19Z'
+updated_date: '2026-12-27T00:44:54Z'
 field_updated_at:
-  content: '2026-12-27T00:39:19.707Z'
+  content: '2026-12-27T00:44:54.871Z'
 labels: []
 dependencies: []
 ordinal: 6000
@@ -14,6 +14,13 @@ workflow_history:
   - at: '2026-12-26T23:58:26Z'
     status: To Do
 ---
+
+## Acceptance Criteria
+<!-- AC:BEGIN -->
+- [ ] #1 Le titre, le champ et le bouton Search sont affichés
+- [ ] #2 Le champ a un label, même s'il est masqué visuellement
+- [ ] #3 Sur mobile, le bouton passe sous le champ
+<!-- AC:END -->
 
 ## Definition of Done
 <!-- DOD:BEGIN -->

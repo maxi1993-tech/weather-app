@@ -4,9 +4,9 @@ title: Créer les prévisions sur 7 jours
 status: To Do
 assignee: []
 created_date: '2026-12-26T23:58:26Z'
-updated_date: '2026-12-27T00:39:20Z'
+updated_date: '2026-12-27T00:44:56Z'
 field_updated_at:
-  content: '2026-12-27T00:39:20.908Z'
+  content: '2026-12-27T00:44:56.020Z'
 labels: []
 dependencies: []
 ordinal: 9000
@@ -14,6 +14,12 @@ workflow_history:
   - at: '2026-12-26T23:58:26Z'
     status: To Do
 ---
+
+## Acceptance Criteria
+<!-- AC:BEGIN -->
+- [ ] #1 Les sept jours affichent leur nom, leur icône et les températures maximale et minimale
+- [ ] #2 Ils sont sur trois colonnes sur mobile et sept sur ordinateur
+<!-- AC:END -->
 
 ## Definition of Done
 <!-- DOD:BEGIN -->

@@ -4,9 +4,9 @@ title: Créer les indicateurs météo
 status: To Do
 assignee: []
 created_date: '2026-12-26T23:58:26Z'
-updated_date: '2026-12-27T00:39:20Z'
+updated_date: '2026-12-27T00:44:55Z'
 field_updated_at:
-  content: '2026-12-27T00:39:20.514Z'
+  content: '2026-12-27T00:44:55.685Z'
 labels: []
 dependencies: []
 ordinal: 8000
@@ -14,6 +14,12 @@ workflow_history:
   - at: '2026-12-26T23:58:26Z'
     status: To Do
 ---
+
+## Acceptance Criteria
+<!-- AC:BEGIN -->
+- [ ] #1 Les quatre indicateurs sont affichés : ressenti, humidité, vent et précipitations
+- [ ] #2 Ils sont sur deux colonnes sur mobile et quatre sur ordinateur
+<!-- AC:END -->
 
 ## Definition of Done
 <!-- DOD:BEGIN -->
