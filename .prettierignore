@@ -1,0 +1,9 @@
+# Suivi et documentation
+backlog/
+docs/
+.claude/
+*.md
+project.json
+
+# Écrit par pnpm
+pnpm-lock.yaml
