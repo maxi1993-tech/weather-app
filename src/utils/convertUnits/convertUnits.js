@@ -1,5 +1,5 @@
 export const celsiusToFahrenheit = (celsius) => {
-  return Math.round((celsius * 9) / 5 + 30);
+  return Math.round((celsius * 9) / 5 + 32);
 };
 
 export const kmhToMph = (kmh) => {
