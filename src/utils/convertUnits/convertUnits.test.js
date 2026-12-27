@@ -1,0 +1,24 @@
+import { describe, expect, test } from "vitest";
+import { celsiusToFahrenheit } from "./convertUnits.js";
+
+describe("celsiusToFahrenheit", () => {
+  test("convertit une température positive", () => {
+    expect(celsiusToFahrenheit(20)).toBe(68);
+  });
+
+  test("convertit une température à 0", () => {
+    expect(celsiusToFahrenheit(0)).toBe(32);
+  });
+
+  test("convertit une température négative", () => {
+    expect(celsiusToFahrenheit(-10)).toBe(14);
+  });
+
+  test("arrondit à l'entier le plus proche", () => {
+    expect(celsiusToFahrenheit(21)).toBe(70);
+  });
+
+  test("arrondit vers le bas quand l'entier inférieur est le plus proche", () => {
+    expect(celsiusToFahrenheit(24)).toBe(75);
+  });
+});
