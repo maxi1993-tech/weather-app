@@ -4,9 +4,9 @@ title: Créer les prévisions par heure
 status: To Do
 assignee: []
 created_date: '2026-12-26T23:58:26Z'
-updated_date: '2026-12-27T00:26:14Z'
+updated_date: '2026-12-27T00:39:21Z'
 field_updated_at:
-  content: '2026-12-27T00:26:14.222Z'
+  content: '2026-12-27T00:39:21.270Z'
 labels: []
 dependencies: []
 ordinal: 10000
@@ -27,4 +27,11 @@ workflow_history:
 - [ ] #3 Conforme à la maquette, de 320 px aux grands écrans, sans débordement
 - [ ] #4 États de survol et de focus de la maquette
 - [ ] #5 Aucune erreur dans la console
+- [ ] #6 Décisions, bugs et leçons notés dans docs/, ou rien à noter
 <!-- DOD:END -->
+
+## Implementation Notes
+
+<!-- SECTION:NOTES:BEGIN -->
+Idée de Max, 27/12/2026, à confirmer en codant : une section avec un h2, un select natif pour le jour et une liste ordonnée ol pour les heures.
+<!-- SECTION:NOTES:END -->

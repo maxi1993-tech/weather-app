@@ -4,6 +4,9 @@ title: Gérer le chargement et l'erreur de l'API
 status: To Do
 assignee: []
 created_date: '2026-12-27T00:26:04Z'
+updated_date: '2026-12-27T00:35:51Z'
+field_updated_at:
+  content: '2026-12-27T00:35:51.614Z'
 labels: []
 dependencies: []
 ordinal: 12000
@@ -32,4 +35,5 @@ Maquettes : design/loading-state.jpg et design/api-error-state.jpg.
 - [ ] #3 Conforme à la maquette, de 320 px aux grands écrans, sans débordement
 - [ ] #4 États de survol et de focus de la maquette
 - [ ] #5 Aucune erreur dans la console
+- [ ] #6 Décisions, bugs et leçons notés dans docs/, ou rien à noter
 <!-- DOD:END -->

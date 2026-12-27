@@ -4,9 +4,9 @@ title: Ajouter le titre et la recherche
 status: To Do
 assignee: []
 created_date: '2026-12-26T23:58:26Z'
-updated_date: '2026-12-27T00:19:05Z'
+updated_date: '2026-12-27T00:39:19Z'
 field_updated_at:
-  content: '2026-12-27T00:19:05.018Z'
+  content: '2026-12-27T00:39:19.707Z'
 labels: []
 dependencies: []
 ordinal: 6000
@@ -22,4 +22,11 @@ workflow_history:
 - [ ] #3 Conforme à la maquette, de 320 px aux grands écrans, sans débordement
 - [ ] #4 États de survol et de focus de la maquette
 - [ ] #5 Aucune erreur dans la console
+- [ ] #6 Décisions, bugs et leçons notés dans docs/, ou rien à noter
 <!-- DOD:END -->
+
+## Implementation Notes
+
+<!-- SECTION:NOTES:BEGIN -->
+Idée de Max, 27/12/2026, à confirmer en codant : un h1, puis un form avec un label, un input de type search et un bouton.
+<!-- SECTION:NOTES:END -->

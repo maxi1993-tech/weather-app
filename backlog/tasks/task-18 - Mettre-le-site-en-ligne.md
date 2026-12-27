@@ -4,6 +4,9 @@ title: Mettre le site en ligne
 status: To Do
 assignee: []
 created_date: '2026-12-27T00:18:45Z'
+updated_date: '2026-12-27T00:35:54Z'
+field_updated_at:
+  content: '2026-12-27T00:35:54.673Z'
 labels: []
 dependencies: []
 ordinal: 18000
@@ -23,3 +26,8 @@ Hébergement à choisir par Max, par exemple GitHub Pages. La solution est ensui
 - [ ] #1 Le site s'ouvre à son adresse publique, sans erreur dans la console
 - [ ] #2 La solution est envoyée sur Frontend Mentor
 <!-- AC:END -->
+
+## Definition of Done
+<!-- DOD:BEGIN -->
+- [ ] #1 Décisions, bugs et leçons notés dans docs/, ou rien à noter
+<!-- DOD:END -->

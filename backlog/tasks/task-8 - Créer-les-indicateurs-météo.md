@@ -4,9 +4,9 @@ title: Créer les indicateurs météo
 status: To Do
 assignee: []
 created_date: '2026-12-26T23:58:26Z'
-updated_date: '2026-12-27T00:19:05Z'
+updated_date: '2026-12-27T00:39:20Z'
 field_updated_at:
-  content: '2026-12-27T00:19:05.720Z'
+  content: '2026-12-27T00:39:20.514Z'
 labels: []
 dependencies: []
 ordinal: 8000
@@ -22,4 +22,11 @@ workflow_history:
 - [ ] #3 Conforme à la maquette, de 320 px aux grands écrans, sans débordement
 - [ ] #4 États de survol et de focus de la maquette
 - [ ] #5 Aucune erreur dans la console
+- [ ] #6 Décisions, bugs et leçons notés dans docs/, ou rien à noter
 <!-- DOD:END -->
+
+## Implementation Notes
+
+<!-- SECTION:NOTES:BEGIN -->
+Idée de Max, 27/12/2026, à confirmer en codant : une liste dl, avec le nom dans dt et la valeur dans dd.
+<!-- SECTION:NOTES:END -->

@@ -4,9 +4,9 @@ title: Créer les prévisions sur 7 jours
 status: To Do
 assignee: []
 created_date: '2026-12-26T23:58:26Z'
-updated_date: '2026-12-27T00:19:06Z'
+updated_date: '2026-12-27T00:39:20Z'
 field_updated_at:
-  content: '2026-12-27T00:19:06.108Z'
+  content: '2026-12-27T00:39:20.908Z'
 labels: []
 dependencies: []
 ordinal: 9000
@@ -22,4 +22,11 @@ workflow_history:
 - [ ] #3 Conforme à la maquette, de 320 px aux grands écrans, sans débordement
 - [ ] #4 États de survol et de focus de la maquette
 - [ ] #5 Aucune erreur dans la console
+- [ ] #6 Décisions, bugs et leçons notés dans docs/, ou rien à noter
 <!-- DOD:END -->
+
+## Implementation Notes
+
+<!-- SECTION:NOTES:BEGIN -->
+Idée de Max, 27/12/2026, à confirmer en codant : une liste ordonnée ol, avec un li par jour.
+<!-- SECTION:NOTES:END -->

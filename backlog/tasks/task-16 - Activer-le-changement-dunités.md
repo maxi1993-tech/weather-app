@@ -4,9 +4,9 @@ title: Activer le changement d'unités
 status: To Do
 assignee: []
 created_date: '2026-12-27T00:14:18Z'
-updated_date: '2026-12-27T00:26:15Z'
+updated_date: '2026-12-27T00:35:53Z'
 field_updated_at:
-  content: '2026-12-27T00:26:15.758Z'
+  content: '2026-12-27T00:35:53.163Z'
 labels: []
 dependencies: []
 ordinal: 16000
@@ -37,4 +37,5 @@ Maquettes : design/dropdown-state.jpg et les versions imperial.
 - [ ] #3 Conforme à la maquette, de 320 px aux grands écrans, sans débordement
 - [ ] #4 États de survol et de focus de la maquette
 - [ ] #5 Aucune erreur dans la console
+- [ ] #6 Décisions, bugs et leçons notés dans docs/, ou rien à noter
 <!-- DOD:END -->

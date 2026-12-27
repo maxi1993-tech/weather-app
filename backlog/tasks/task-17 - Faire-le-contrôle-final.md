@@ -4,6 +4,9 @@ title: Faire le contrôle final
 status: To Do
 assignee: []
 created_date: '2026-12-27T00:18:45Z'
+updated_date: '2026-12-27T00:35:53Z'
+field_updated_at:
+  content: '2026-12-27T00:35:53.900Z'
 labels: []
 dependencies: []
 ordinal: 17000
@@ -27,3 +30,8 @@ Avant la mise en ligne, sur pnpm preview, en navigation privée pour Lighthouse.
 - [ ] #5 Le validateur W3C ne signale aucune erreur
 - [ ] #6 Lighthouse est lancé sur mobile et sur ordinateur, et ses alertes sont traitées ou expliquées
 <!-- AC:END -->
+
+## Definition of Done
+<!-- DOD:BEGIN -->
+- [ ] #1 Décisions, bugs et leçons notés dans docs/, ou rien à noter
+<!-- DOD:END -->

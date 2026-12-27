@@ -4,9 +4,9 @@ title: Afficher la vraie météo d'une ville fixe
 status: To Do
 assignee: []
 created_date: '2026-12-27T00:14:17Z'
-updated_date: '2026-12-27T00:26:14Z'
+updated_date: '2026-12-27T00:35:51Z'
 field_updated_at:
-  content: '2026-12-27T00:26:14.946Z'
+  content: '2026-12-27T00:35:51.223Z'
 labels: []
 dependencies: []
 ordinal: 11000
@@ -34,4 +34,5 @@ Les coordonnées sont écrites dans le code. Les données viennent d'Open-Meteo 
 - [ ] #3 Conforme à la maquette, de 320 px aux grands écrans, sans débordement
 - [ ] #4 États de survol et de focus de la maquette
 - [ ] #5 Aucune erreur dans la console
+- [ ] #6 Décisions, bugs et leçons notés dans docs/, ou rien à noter
 <!-- DOD:END -->
