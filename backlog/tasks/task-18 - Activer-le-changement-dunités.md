@@ -4,9 +4,9 @@ title: Activer le changement d'unités
 status: To Do
 assignee: []
 created_date: '2026-12-27T00:14:18Z'
-updated_date: '2026-12-27T13:06:39Z'
+updated_date: '2026-12-27T16:09:17Z'
 field_updated_at:
-  content: '2026-12-27T13:06:39.409Z'
+  content: '2026-12-27T16:09:17.273Z'
 labels: []
 dependencies: []
 ordinal: 18000
@@ -39,3 +39,9 @@ Maquettes : design/dropdown-state.jpg et les versions imperial.
 - [ ] #5 Aucune erreur dans la console
 - [ ] #6 Décisions, bugs et leçons notés dans docs/, ou rien à noter
 <!-- DOD:END -->
+
+## Implementation Notes
+
+<!-- SECTION:NOTES:BEGIN -->
+Choix de Max, 27/12/2026 : la pluie en pouces s'affiche toujours avec deux décimales. mmToInches rend 0.2, la page affiche 0.20.
+<!-- SECTION:NOTES:END -->

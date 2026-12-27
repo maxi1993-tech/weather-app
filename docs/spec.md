@@ -23,7 +23,7 @@ L'utilisateur peut :
 
 La maquette prévoit aussi le chargement, l'erreur de l'API, la recherche en cours, les suggestions de lieux et l'absence de résultat.
 
-Hors périmètre : les neuf idées de `../backlog/drafts/`, tant que Max n'en fait pas des tâches.
+Hors périmètre : les idées de `../backlog/drafts/`, tant que Max n'en fait pas des tâches.
 
 ## Résultat observable et vérification
 

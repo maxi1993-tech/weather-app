@@ -4,9 +4,9 @@ title: Créer le Layout avec le Header et le Footer
 status: To Do
 assignee: []
 created_date: '2026-12-26T23:58:26Z'
-updated_date: '2026-12-27T00:54:25Z'
+updated_date: '2026-12-27T16:09:17Z'
 field_updated_at:
-  content: '2026-12-27T00:54:25.262Z'
+  content: '2026-12-27T16:09:17.729Z'
 labels: []
 dependencies: []
 ordinal: 6000
@@ -38,4 +38,6 @@ workflow_history:
 Idée de Max, 27/12/2026, à confirmer en codant : un composant Layout avec le Header et le Footer, et le main entre les deux.
 
 À partir de cette tâche : une branche par fonctionnalité.
+
+Rangement des fichiers : voir docs/architecture.md, à compléter avec les composants créés.
 <!-- SECTION:NOTES:END -->

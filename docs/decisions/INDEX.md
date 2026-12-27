@@ -1,8 +1,11 @@
-<!-- notes.js ebbbf9780fed16a8b840838a24ec935d21b9054e578094990218034a8ad4c8b6 -->
+<!-- notes.js dc856d4db16c9366a739814c86b9af9d31360a56ae75c422e4e3ede4297c3e97 -->
 # decisions
 
 - 2026-12-27 [Utiliser un select natif pour le choix du jour](2026-12-27-utiliser-un-select-natif-pour-le-choix-du-jour.md) · active · html, accessibilite
+- 2026-12-27 [Ranger chaque composant dans son dossier](2026-12-27-ranger-chaque-composant-dans-son-dossier.md) · active · architecture, composants, react
 - 2026-12-27 [Ne pas installer html-validate](2026-12-27-ne-pas-installer-html-validate.md) · active · html, tests
+- 2026-12-27 [Garder un commit de fusion par branche](2026-12-27-garder-un-commit-de-fusion-par-branche.md) · active · git, documentation
+- 2026-12-27 [Garder deux décimales pour la pluie en pouces](2026-12-27-garder-deux-decimales-pour-la-pluie-en-pouces.md) · active · javascript, donnees
 - 2026-12-27 [Écrire le style en CSS natif](2026-12-27-ecrire-le-style-en-css-natif.md) · active · css, autonomie
 - 2026-12-27 [Construire la page statique avant la logique](2026-12-27-construire-la-page-statique-avant-la-logique.md) · active · react, architecture
 - 2026-12-27 [Choisir ESLint plutôt qu'Oxlint](2026-12-27-choisir-eslint-plutot-qu-oxlint.md) · active · javascript, react
