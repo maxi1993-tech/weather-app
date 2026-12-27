@@ -16,7 +16,10 @@
 
 ## Commandes vérifiées
 
-Aucune commande vérifiée pour le moment.
+- `pnpm install` : installer les paquets
+- `pnpm dev` : lancer le site
+- `pnpm lint` : contrôler le JavaScript
+- `pnpm build` : préparer la version à publier
 
 ## Contraintes et pièges
 

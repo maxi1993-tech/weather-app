@@ -6,10 +6,10 @@ written-by: init-project
 
 # Reprise
 
-Base documentaire initialisée.
+Projet créé : Vite, suivi, 19 tâches et premières décisions. `pnpm lint` et `pnpm build` passent. Le code est encore celui de la démo de Vite.
 
-Blocage : À vérifier.
-Git : À vérifier dans le dépôt concerné.
+Blocage : aucun.
+Git : voir `git status -sb`.
 
 ## Prochaines actions
 
