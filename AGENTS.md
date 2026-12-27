@@ -20,4 +20,5 @@ Aucune commande vérifiée pour le moment.
 
 ## Contraintes et pièges
 
-À compléter avec ce qui est propre au projet.
+- Dès qu'un choix, un bug ou une notion compte, propose la fiche tout de suite, sans attendre la clôture. Pose les questions une par une, Max rédige.
+- Avant de terminer une tâche, vérifie avec Max la case « Décisions, bugs et leçons notés ».
