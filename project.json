@@ -1,0 +1,13 @@
+{
+  "id": "weather-app",
+  "name": "weather-app",
+  "zone": "frontend-mentor",
+  "stack": [
+    "React",
+    "Vite",
+    "CSS natif",
+    "pnpm"
+  ],
+  "deadlines": [],
+  "base": 1
+}
