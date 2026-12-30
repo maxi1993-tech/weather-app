@@ -6,15 +6,15 @@ written-by: close-session
 
 # Reprise
 
-Les polices, les couleurs et le reset sont dans `src/index.css`, sur `main`, avec une CI verte. La TASK-6 commence par la branche `feature/layout`, puis le découpage du Layout, du Header et du Footer à partir de la maquette dans `design/`.
+Le Layout, le Header et le Footer sont sur `main`, adaptés de 320 px aux grands écrans, avec une CI verte. La TASK-7 commence par une nouvelle branche, puis le menu des unités dans le Header, avec le focus blanc de la maquette.
 
 Blocage : aucun.
 Git : voir `git status -sb`.
 
 ## Prochaines actions
 
-1. TASK-6 Créer le Layout avec le Header et le Footer
-2. TASK-7 Ajouter le menu des unités dans le Header
-3. TASK-8 Ajouter le titre et la recherche
-4. TASK-9 Créer la carte de météo actuelle
-5. TASK-10 Créer les indicateurs météo
+1. TASK-7 Ajouter le menu des unités dans le Header
+2. TASK-8 Ajouter le titre et la recherche
+3. TASK-9 Créer la carte de météo actuelle
+4. TASK-10 Créer les indicateurs météo
+5. TASK-11 Créer les prévisions sur 7 jours

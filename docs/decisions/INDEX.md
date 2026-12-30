@@ -1,7 +1,9 @@
-<!-- notes.js 632dea47c374a4f265a202f5999ef0cb45733727205407c334a9b8864cea5c78 -->
+<!-- notes.js 1d6baeca9b2ad4c5185fd5a2eb6222e20840fa16010d859ef73749055c87ca49 -->
 # decisions
 
+- 2026-12-30 [Utiliser une variable fluid pour les tailles fluides](2026-12-30-utiliser-une-variable-fluid-pour-les-tailles-fluides.md) · active · css, responsive
 - 2026-12-30 [Mélanger polices variable et static](2026-12-30-melanger-polices-variable-et-static.md) · active · css, performance
+- 2026-12-30 [Fusionner chaque branche par une pull request](2026-12-30-fusionner-chaque-branche-par-une-pull-request.md) · active · git, documentation
 - 2026-12-27 [Utiliser un select natif pour le choix du jour](2026-12-27-utiliser-un-select-natif-pour-le-choix-du-jour.md) · active · html, accessibilite
 - 2026-12-27 [Ranger chaque composant dans son dossier](2026-12-27-ranger-chaque-composant-dans-son-dossier.md) · active · architecture, composants, react
 - 2026-12-27 [Ne pas installer html-validate](2026-12-27-ne-pas-installer-html-validate.md) · active · html, tests

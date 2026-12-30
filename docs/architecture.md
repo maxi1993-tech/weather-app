@@ -6,20 +6,34 @@ Le besoin est dans `spec.md`. Le site utilise React, Vite et du CSS natif.
 
 ## Composants et responsabilités
 
-Aucun composant n'est encore créé, à part `src/App.jsx`. Chacun aura son dossier, avec son JSX, son CSS et son test. Exemple prévu :
+Chaque composant a son dossier, avec son JSX, son CSS et, si besoin, son test.
 
 ```text
 src/
+  App.jsx
+  index.css
   components/
-    Header/
-      Header.jsx
-      Header.css
-      Header.test.jsx
+    Layout/
+      Layout.jsx
+      Layout.css
+      Header/
+        Header.jsx
+        Header.css
+      Footer/
+        Footer.jsx
+        Footer.css
   utils/
     convertUnits/
       convertUnits.js
       convertUnits.test.js
 ```
+
+- `App` donne au `Layout` le contenu de la page, dans la prop `children`.
+- `Layout` place ce contenu dans le `main`, entre le `Header` et le `Footer`. Il gère aussi les marges et la largeur maximale.
+- `Header` affiche le logo.
+- `Footer` affiche l'attribution du challenge.
+
+`Header` et `Footer` sont rangés dans `Layout`, car lui seul les utilise.
 
 `src/utils/` contient les fonctions sans affichage qui servent à plusieurs composants. `convertUnits.js` existe déjà et convertit la température, le vent et la pluie.
 
@@ -33,6 +47,7 @@ src/
 - [Garder deux décimales pour la pluie en pouces](decisions/2026-12-27-garder-deux-decimales-pour-la-pluie-en-pouces.md)
 - [Écrire le style en CSS natif](decisions/2026-12-27-ecrire-le-style-en-css-natif.md)
 - [Construire la page statique avant la logique](decisions/2026-12-27-construire-la-page-statique-avant-la-logique.md)
+- [Utiliser une variable fluid pour les tailles fluides](decisions/2026-12-30-utiliser-une-variable-fluid-pour-les-tailles-fluides.md)
 
 ## Comment vérifier le comportement
 
