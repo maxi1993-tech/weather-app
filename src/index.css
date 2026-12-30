@@ -25,8 +25,21 @@
   font-display: swap;
 }
 
+:root {
+  --neutral-900: hsl(243deg 96% 9%);
+  --neutral-800: hsl(243deg 27% 20%);
+  --neutral-700: hsl(243deg 23% 24%);
+  --neutral-600: hsl(243deg 23% 30%);
+  --neutral-300: hsl(240deg 6% 70%);
+  --neutral-200: hsl(250deg 6% 84%);
+  --neutral-0: hsl(0deg 0% 100%);
+  --orange-500: hsl(28deg 100% 52%);
+  --blue-500: hsl(233deg 67% 56%);
+  --blue-700: hsl(248deg 70% 36%);
+}
+
 body {
-  color: white;
-  background-color: hsl(243deg 96% 9%);
+  color: var(--neutral-0);
+  background-color: var(--neutral-900);
   font-family: "DM Sans", sans-serif;
 }
