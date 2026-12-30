@@ -4,9 +4,9 @@ title: Créer le Layout avec le Header et le Footer
 status: To Do
 assignee: []
 created_date: '2026-12-26T23:58:26Z'
-updated_date: '2026-12-27T16:09:17Z'
+updated_date: '2026-12-30T12:37:43Z'
 field_updated_at:
-  content: '2026-12-27T16:09:17.729Z'
+  content: '2026-12-30T12:37:43.334Z'
 labels: []
 dependencies: []
 ordinal: 6000
@@ -40,4 +40,6 @@ Idée de Max, 27/12/2026, à confirmer en codant : un composant Layout avec le H
 À partir de cette tâche : une branche par fonctionnalité.
 
 Rangement des fichiers : voir docs/architecture.md, à compléter avec les composants créés.
+
+Décision de Max, 30/12/2026 : à partir de cette tâche, la branche est fusionnée par une pull request sur GitHub, relue par Max avant la fusion, avec une CI verte. Garder un commit de fusion. Écrire la fiche de décision pendant la tâche.
 <!-- SECTION:NOTES:END -->
