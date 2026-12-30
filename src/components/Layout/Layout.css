@@ -1,0 +1,14 @@
+.container-layout {
+  display: flex;
+  flex-direction: column;
+  max-width: 1440px;
+  margin-inline: auto;
+  padding: clamp(16px, 16px + 32 * var(--fluid), 48px)
+    clamp(16px, 16px + 96 * var(--fluid), 112px) 16px;
+  min-height: 100dvh;
+}
+
+.main {
+  padding-bottom: 48px;
+  flex-grow: 1;
+}
