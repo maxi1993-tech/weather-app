@@ -4,9 +4,9 @@ title: Ajouter le menu des unités dans le Header
 status: To Do
 assignee: []
 created_date: '2026-12-26T23:58:26Z'
-updated_date: '2026-12-27T00:44:54Z'
+updated_date: '2026-12-30T16:34:37Z'
 field_updated_at:
-  content: '2026-12-27T00:44:54.421Z'
+  content: '2026-12-30T16:34:37.283Z'
 labels: []
 dependencies: []
 ordinal: 7000
@@ -35,4 +35,6 @@ workflow_history:
 
 <!-- SECTION:NOTES:BEGIN -->
 Idée de Max, 27/12/2026, à confirmer en codant : le menu des unités est un composant placé dans le Header.
+
+Focus blanc de la maquette, avec un petit écart autour de l'élément : à faire ici, sur le bouton et les choix du menu. Voir design/focus-state.jpg.
 <!-- SECTION:NOTES:END -->
