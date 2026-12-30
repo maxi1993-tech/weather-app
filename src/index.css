@@ -1,3 +1,33 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button {
+  color: inherit;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
 @font-face {
   font-family: "DM Sans";
   src: url("../assets/fonts/DM_Sans/DMSans-VariableFont_opsz,wght.ttf")
@@ -39,7 +69,10 @@
 }
 
 body {
+  min-height: 100dvh;
+  line-height: 1.5;
   color: var(--neutral-0);
   background-color: var(--neutral-900);
   font-family: "DM Sans", sans-serif;
+  font-size: 1.125rem;
 }
