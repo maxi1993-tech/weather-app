@@ -1,9 +1,10 @@
 import Logo from "../../../../assets/images/logo.svg";
+import "./Header.css";
 
 function Header() {
   return (
     <header>
-      <img src={Logo} alt="Weather Now" />
+      <img className="header-img" src={Logo} alt="Weather Now" />
     </header>
   );
 }

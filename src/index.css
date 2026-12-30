@@ -76,3 +76,8 @@ body {
   font-family: "DM Sans", sans-serif;
   font-size: 1.125rem;
 }
+
+h1 {
+  padding-block: 48px;
+  text-align: center;
+}
