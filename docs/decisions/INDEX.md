@@ -1,6 +1,7 @@
-<!-- notes.js 29d389996bd22a9883cf9d5cb710367bce68f5c6bf1c17d24259a2df8a4b569e -->
+<!-- notes.js 632dea47c374a4f265a202f5999ef0cb45733727205407c334a9b8864cea5c78 -->
 # decisions
 
+- 2026-12-30 [Mélanger polices variable et static](2026-12-30-melanger-polices-variable-et-static.md) · active · css, performance
 - 2026-12-27 [Utiliser un select natif pour le choix du jour](2026-12-27-utiliser-un-select-natif-pour-le-choix-du-jour.md) · active · html, accessibilite
 - 2026-12-27 [Ranger chaque composant dans son dossier](2026-12-27-ranger-chaque-composant-dans-son-dossier.md) · active · architecture, composants, react
 - 2026-12-27 [Ne pas installer html-validate](2026-12-27-ne-pas-installer-html-validate.md) · active · html, tests
