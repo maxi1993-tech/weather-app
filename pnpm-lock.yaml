@@ -48,9 +48,15 @@ importers:
       stylelint:
         specifier: ^18.3.0
         version: 18.3.0
+      stylelint-config-recess-order:
+        specifier: ^7.10.2
+        version: 7.10.2(stylelint-order@9.0.0(stylelint@18.3.0))(stylelint@18.3.0)
       stylelint-config-standard:
         specifier: ^41.1.0
         version: 41.1.0(stylelint@18.3.0)
+      stylelint-order:
+        specifier: ^9.0.0
+        version: 9.0.0(stylelint@18.3.0)
       vite:
         specifier: ^8.4.5
         version: 8.4.6
@@ -890,6 +896,11 @@ packages:
     resolution: {integrity: sha512-GwxlMgTTXwIom+ebC7an3k6RaJDwklRQQnfiXsLPGicu8FYV/k/+1/9YY2OU2+r938H2t4X0TDxoif+HP2rjzQ==}
     engines: {node: '>=4'}
 
+  postcss-sorting@11.0.0:
+    resolution: {integrity: sha512-7+2QRoi+2f1h/KP0ZTHQZiwKG5DDQo504XbnY5YB9nmLdTfQ1DKCIB86Zhm3WHGAT13Q+iYBByz9Lj4eedE5cg==}
+    peerDependencies:
+      postcss: ^8.4.20
+
   postcss-value-parser@4.2.0:
     resolution: {integrity: sha512-1NNCs6uurfkVbeXG4S8JFT9t19m45ICnif8zWLd5oPSZ50QnwMfK+H3jv408d4jw/7Bttv5axS5IiHoLaVNHeQ==}
 
@@ -954,6 +965,12 @@ packages:
   std-env@4.3.0:
     resolution: {integrity: sha512-OtU/EgQ1kIm5KwqQpBC6ZEMXrZRui11w8zgfTWp8cdO9B8OaPsbA8bTHO2P+HNo1VlUTGMVBwPhydu6poeXiag==}
 
+  stylelint-config-recess-order@7.10.2:
+    resolution: {integrity: sha512-KZZTagoOcnqljXAeNeyFR7p+gs5axByiCbMdjx3KY2erCgSg79yZf/zL2DwVTfZwi6qS8t/mhlpxF+zo4Ru19A==}
+    peerDependencies:
+      stylelint: ^16.18.0 || ^17.0.0 || ^18.0.0
+      stylelint-order: ^7.0.0 || ^8.0.0 || ^9.0.0
+
   stylelint-config-recommended@19.1.0:
     resolution: {integrity: sha512-DurXBzvz2cmVX2rM1JMDCbPIq+MRKhIPY743lFk1DjUoyx7giLfN+HR8Hilw+kE2nE5blaXhVf66edvQGnLdwA==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
@@ -965,6 +982,12 @@ packages:
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
     peerDependencies:
       stylelint: ^18.0.0
+
+  stylelint-order@9.0.0:
+    resolution: {integrity: sha512-zcDFbwWU6yDpjkhsiZiv3T27nLYqleYZJS/pSe0pdwp3lHLeR8eXFjRUHyr0D/iEVkZ4yFSGoAS3nesPeggzTg==}
+    engines: {node: '>=20.19.0'}
+    peerDependencies:
+      stylelint: ^16.18.0 || ^17.0.0 || ^18.0.0
 
   stylelint@18.3.0:
     resolution: {integrity: sha512-fcsBqord5OCCGr++dbfhKoa2UIwSnxJOqzRAb6IREBJJRKs3h7kS5JzhgnYOJxh0wXvS2wh1LXIdumdSPsktbw==}
@@ -1827,6 +1850,10 @@ snapshots:
     dependencies:
       util-deprecate: 1.0.2
 
+  postcss-sorting@11.0.0(postcss@8.5.35):
+    dependencies:
+      postcss: 8.5.35
+
   postcss-value-parser@4.2.0: {}
 
   postcss@8.5.35:
@@ -1890,6 +1917,11 @@ snapshots:
 
   std-env@4.3.0: {}
 
+  stylelint-config-recess-order@7.10.2(stylelint-order@9.0.0(stylelint@18.3.0))(stylelint@18.3.0):
+    dependencies:
+      stylelint: 18.3.0
+      stylelint-order: 9.0.0(stylelint@18.3.0)
+
   stylelint-config-recommended@19.1.0(stylelint@18.3.0):
     dependencies:
       stylelint: 18.3.0
@@ -1898,6 +1930,12 @@ snapshots:
     dependencies:
       stylelint: 18.3.0
       stylelint-config-recommended: 19.1.0(stylelint@18.3.0)
+
+  stylelint-order@9.0.0(stylelint@18.3.0):
+    dependencies:
+      postcss: 8.5.35
+      postcss-sorting: 11.0.0(postcss@8.5.35)
+      stylelint: 18.3.0
 
   stylelint@18.3.0:
     dependencies:
