@@ -1,12 +1,12 @@
 ---
 project: "weather-app"
-updated: "2026-12-30"
+updated: "2026-12-31"
 written-by: close-session
 ---
 
 # Reprise
 
-Le Layout, le Header et le Footer sont sur `main`, adaptés de 320 px aux grands écrans, avec une CI verte. La TASK-7 commence par une nouvelle branche, puis le menu des unités dans le Header, avec le focus blanc de la maquette.
+La TASK-7 est en cours sur la branche `feature/units-menu`. Le HTML, le bouton Units et le panneau sont faits. Première action, dans `UnitsMenu.css` : remettre `gap: 4px` sur `.units-menu-group`, puis afficher `icon-checkmark.svg` à droite du choix coché. Il restera le survol, le focus blanc et la Definition of Done.
 
 Blocage : aucun.
 Git : voir `git status -sb`.
@@ -14,7 +14,7 @@ Git : voir `git status -sb`.
 ## Prochaines actions
 
 1. TASK-7 Ajouter le menu des unités dans le Header
-2. TASK-8 Ajouter le titre et la recherche
-3. TASK-9 Créer la carte de météo actuelle
-4. TASK-10 Créer les indicateurs météo
-5. TASK-11 Créer les prévisions sur 7 jours
+2. TASK-24 Passer les tailles CSS en rem et en variables
+3. TASK-8 Ajouter le titre et la recherche
+4. TASK-9 Créer la carte de météo actuelle
+5. TASK-10 Créer les indicateurs météo

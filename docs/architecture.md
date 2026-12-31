@@ -19,6 +19,9 @@ src/
       Header/
         Header.jsx
         Header.css
+        UnitsMenu/
+          UnitsMenu.jsx
+          UnitsMenu.css
       Footer/
         Footer.jsx
         Footer.css
@@ -30,10 +33,11 @@ src/
 
 - `App` donne au `Layout` le contenu de la page, dans la prop `children`.
 - `Layout` place ce contenu dans le `main`, entre le `Header` et le `Footer`. Il gère aussi les marges et la largeur maximale.
-- `Header` affiche le logo.
+- `Header` affiche le logo et le `UnitsMenu`.
+- `UnitsMenu` contient le bouton Units et le panneau des unités. Ils restent ensemble, car le bouton ne sert qu'à ouvrir ce panneau.
 - `Footer` affiche l'attribution du challenge.
 
-`Header` et `Footer` sont rangés dans `Layout`, car lui seul les utilise.
+`Header` et `Footer` sont rangés dans `Layout`, car lui seul les utilise. `UnitsMenu` est dans `Header` pour la même raison.
 
 `src/utils/` contient les fonctions sans affichage qui servent à plusieurs composants. `convertUnits.js` existe déjà et convertit la température, le vent et la pluie.
 

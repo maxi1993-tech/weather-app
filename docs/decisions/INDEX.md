@@ -1,6 +1,7 @@
-<!-- notes.js 1d6baeca9b2ad4c5185fd5a2eb6222e20840fa16010d859ef73749055c87ca49 -->
+<!-- notes.js a2d5a41cc7a0b3bcae22d6b5fce71aa40c447330d5ce5beb200e93615291c62e -->
 # decisions
 
+- 2026-12-31 [Trier les propriétés CSS avec Stylelint](2026-12-31-trier-les-proprietes-css-avec-stylelint.md) · active · css, tests
 - 2026-12-30 [Utiliser une variable fluid pour les tailles fluides](2026-12-30-utiliser-une-variable-fluid-pour-les-tailles-fluides.md) · active · css, responsive
 - 2026-12-30 [Mélanger polices variable et static](2026-12-30-melanger-polices-variable-et-static.md) · active · css, performance
 - 2026-12-30 [Fusionner chaque branche par une pull request](2026-12-30-fusionner-chaque-branche-par-une-pull-request.md) · active · git, documentation

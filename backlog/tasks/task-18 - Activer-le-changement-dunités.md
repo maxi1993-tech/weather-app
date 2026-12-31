@@ -4,9 +4,9 @@ title: Activer le changement d'unités
 status: To Do
 assignee: []
 created_date: '2026-12-27T00:14:18Z'
-updated_date: '2026-12-27T16:09:17Z'
+updated_date: '2026-12-31T14:39:54Z'
 field_updated_at:
-  content: '2026-12-27T16:09:17.273Z'
+  content: '2026-12-31T14:39:54.255Z'
 labels: []
 dependencies: []
 ordinal: 18000
@@ -44,4 +44,6 @@ Maquettes : design/dropdown-state.jpg et les versions imperial.
 
 <!-- SECTION:NOTES:BEGIN -->
 Choix de Max, 27/12/2026 : la pluie en pouces s'affiche toujours avec deux décimales. mmToInches rend 0.2, la page affiche 0.20.
+
+Idée de Max, 31/12/2026, à confirmer en codant : un état isOpen à false au départ, inversé au clic avec setIsOpen((prev) => !prev). Le bouton Units annonce l'état avec aria-expanded, et aria-controls peut le relier au panneau.
 <!-- SECTION:NOTES:END -->
