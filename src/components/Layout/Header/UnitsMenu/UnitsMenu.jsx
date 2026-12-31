@@ -1,39 +1,76 @@
+import IconUnits from "../../../../../assets/images/icon-units.svg";
+import IconDropdown from "../../../../../assets/images/icon-dropdown.svg";
+import "./UnitsMenu.css";
+
 function UnitsMenu() {
   return (
-    <div className="container-units-menu">
-      <button type="button">Units</button>
-      <div>
-        <button type="button">Switch to Imperial</button>
-        <fieldset>
-          <legend>Temperature</legend>
-          <label>
-            <input type="radio" name="temperature" defaultChecked />
+    <div className="units-menu-container">
+      <button className="units-menu-button" type="button">
+        <img className="units-menu-icon" src={IconUnits} alt="" />
+        Units
+        <img className="units-menu-arrow" src={IconDropdown} alt="" />
+      </button>
+      <div className="units-menu-panel">
+        <button className="units-menu-switch" type="button">
+          Switch to Imperial
+        </button>
+        <fieldset className="units-menu-group">
+          <legend className="units-menu-title">Temperature</legend>
+          <label className="units-menu-option">
+            <input
+              className="units-menu-radio"
+              type="radio"
+              name="temperature"
+              defaultChecked
+            />
             Celsius (°C)
           </label>
-          <label>
-            <input type="radio" name="temperature" />
+          <label className="units-menu-option">
+            <input
+              className="units-menu-radio"
+              type="radio"
+              name="temperature"
+            />
             Fahrenheit (°F)
           </label>
         </fieldset>
-        <fieldset>
-          <legend>Wind Speed</legend>
-          <label>
-            <input type="radio" name="wind-speed" defaultChecked />
+        <fieldset className="units-menu-group">
+          <legend className="units-menu-title">Wind Speed</legend>
+          <label className="units-menu-option">
+            <input
+              className="units-menu-radio"
+              type="radio"
+              name="wind-speed"
+              defaultChecked
+            />
             km/h
           </label>
-          <label>
-            <input type="radio" name="wind-speed" />
+          <label className="units-menu-option">
+            <input
+              className="units-menu-radio"
+              type="radio"
+              name="wind-speed"
+            />
             mph
           </label>
         </fieldset>
-        <fieldset>
-          <legend>Precipitation</legend>
-          <label>
-            <input type="radio" name="precipitation" defaultChecked />
+        <fieldset className="units-menu-group">
+          <legend className="units-menu-title">Precipitation</legend>
+          <label className="units-menu-option">
+            <input
+              className="units-menu-radio"
+              type="radio"
+              name="precipitation"
+              defaultChecked
+            />
             Millimeters (mm)
           </label>
-          <label>
-            <input type="radio" name="precipitation" />
+          <label className="units-menu-option">
+            <input
+              className="units-menu-radio"
+              type="radio"
+              name="precipitation"
+            />
             Inches (in)
           </label>
         </fieldset>
