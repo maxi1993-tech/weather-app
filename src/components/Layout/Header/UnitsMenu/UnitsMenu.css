@@ -20,10 +20,6 @@
   border-radius: 8px;
 }
 
-.units-menu-switch:hover {
-  background-color: var(--neutral-700);
-}
-
 .units-menu-icon {
   width: clamp(14px, 14px + 2 * var(--fluid), 16px);
 }
@@ -51,6 +47,7 @@
 .units-menu-group {
   display: flex;
   flex-direction: column;
+  gap: 4px;
   padding: 0;
   margin: 0;
   border: 0;
@@ -63,19 +60,40 @@
 
 .units-menu-option {
   padding: 10px 8px;
+  cursor: pointer;
   border-radius: 8px;
 }
 
 .units-menu-option:has(:checked) {
   background-color: var(--neutral-700);
+  background-image: url("../../../../../assets/images/icon-checkmark.svg");
+  background-repeat: no-repeat;
+  background-position: right 8px center;
 }
 
 .units-menu-title {
-  padding: 8px;
+  padding: 7px 8px;
   font-size: 14px;
   color: var(--neutral-300);
 }
 
 .units-menu-radio {
   appearance: none;
+}
+
+.units-menu-option:hover,
+.units-menu-button:hover,
+.units-menu-switch:hover {
+  background-color: var(--neutral-700);
+}
+
+.units-menu-switch:focus-visible,
+.units-menu-option:has(:focus-visible) {
+  outline: 1px solid var(--neutral-0);
+  outline-offset: 1px;
+}
+
+.units-menu-button:focus-visible {
+  outline: 2px solid var(--neutral-0);
+  outline-offset: 3px;
 }
