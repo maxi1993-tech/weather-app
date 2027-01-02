@@ -1,6 +1,7 @@
-<!-- notes.js a2d5a41cc7a0b3bcae22d6b5fce71aa40c447330d5ce5beb200e93615291c62e -->
+<!-- notes.js 8ad473e633bd95c037dc079074f97401afa28dbae2a1baf196e835bc67c4439d -->
 # decisions
 
+- 2027-01-02 [Dessiner la coche du menu en CSS](2027-01-02-dessiner-la-coche-du-menu-en-css.md) · active · css, accessibilite
 - 2026-12-31 [Trier les propriétés CSS avec Stylelint](2026-12-31-trier-les-proprietes-css-avec-stylelint.md) · active · css, tests
 - 2026-12-30 [Utiliser une variable fluid pour les tailles fluides](2026-12-30-utiliser-une-variable-fluid-pour-les-tailles-fluides.md) · active · css, responsive
 - 2026-12-30 [Mélanger polices variable et static](2026-12-30-melanger-polices-variable-et-static.md) · active · css, performance

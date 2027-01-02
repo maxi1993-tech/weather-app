@@ -1,7 +1,7 @@
 ---
 project: "weather-app"
 updated: "2027-01-02"
-written-by: claude
+written-by: close-session
 ---
 
 # Reprise
