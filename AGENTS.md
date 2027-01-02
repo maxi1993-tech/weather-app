@@ -27,5 +27,5 @@
 
 ## Contraintes et pièges
 
-- Dès qu'un choix, un bug ou une notion compte, propose la fiche tout de suite, sans attendre la clôture. Pose les questions une par une, Max rédige.
+- Dès qu'un choix, un bug ou une notion compte, propose la fiche tout de suite, sans attendre la clôture. L'IA pose les questions une par une, vérifie que Max comprend le pourquoi, puis rédige et range.
 - Avant de terminer une tâche, vérifie avec Max la case « Décisions, bugs et leçons notés ».
