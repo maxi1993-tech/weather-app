@@ -6,7 +6,7 @@ written-by: claude
 
 # Reprise
 
-La TASK-7 est terminée sur la branche `feature/units-menu`. Première action : si la branche n'est pas encore dans `main`, la fusionner par une pull request, relue par Max, avec une CI verte. Ensuite, commencer la TASK-24 sur une nouvelle branche.
+La TASK-7 est terminée et fusionnée dans `main`. Première action : lire la TASK-24, puis créer sa branche.
 
 Blocage : aucun.
 Git : voir `git status -sb`.
